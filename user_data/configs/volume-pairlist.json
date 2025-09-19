@@ -1,0 +1,16 @@
+{
+  "pairlists": [
+    {
+      "method": "VolumePairList",
+      "number_assets": 120,
+      "sort_key": "quoteVolume",
+      "min_value": 0,
+      "refresh_period": 1440
+    }
+  ],
+  "exchange": {
+    "name": "binance",
+    "pair_whitelist": [],
+    "pair_blacklist": []
+  }
+}
